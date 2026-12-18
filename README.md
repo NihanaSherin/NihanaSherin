@@ -1,16 +1,37 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Nihana Sherin P</h1>
 
-<!--
-**NihanaSherinP/NihanaSherinP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Python & Django Developer | Building Scalable HRMS & CRM Solutions</h3>
 
-Here are some ideas to get you started:
+<p align="center"><b>Django | DRF | Celery | Channels Developer</b></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🔭 Currently building **Horilla HRMS & CRM**
+- ⚙️ Developing scalable modules like:
+  - Leads, Opportunities & Forecasting
+  - Automations, Approvals & Workflows
+  - Mail Integration (mail-to-lead)
+  - WhatsApp & Real-time Calls
+  - Duplicate Detection & Reports
+- 🧠 Focused on:
+  - Clean Django Architecture
+  - Event-driven, modular apps
+  - Performance Optimization
+  - Workflow Automation
+- 💬 Ask me about: Django, DRF, Celery, Django Channels
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/DRF-A30000)
+![Celery](https://img.shields.io/badge/Celery-37814A?logo=celery&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+## 📫 Find me
+
+[dev.to](https://dev.to/nihanasherinp) · [LinkedIn](www.linkedin.com/in/nihana-sherin-p-312a85174)
