@@ -35,4 +35,4 @@
 ## 📫 Find Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/nihana-sherin-p-312a85174)
-- ✍️ [dev.to](https://dev.to/nihanasherinp)
+- ✍️ [dev.to](https://dev.to/nihanasherin)
