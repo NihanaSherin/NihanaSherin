@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Nihana Sherin P</h1>
+<h1 align="center">Hi 👋, I'm Nihana Sherin</h1>
 
 <h3 align="center">Python & Django Developer | Building Scalable HRMS & CRM Solutions</h3>
 
